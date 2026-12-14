@@ -1,0 +1,21 @@
+configuration,subset,TP,FP,FN
+baseline,CNIC,3,34,7
+baseline,PHONE,10,39,0
+baseline,IBAN,0,35,10
+baseline,SECRET,2,24,8
+baseline,Roman Urdu,3,44,7
+baseline,Roman Urdu / CNIC,0,13,3
+baseline,Roman Urdu / PHONE,3,16,0
+baseline,Roman Urdu / IBAN,0,9,2
+baseline,Roman Urdu / SECRET,0,6,2
+baseline,ALL,18,176,32
+extended,CNIC,10,34,0
+extended,PHONE,10,39,0
+extended,IBAN,10,35,0
+extended,SECRET,9,25,1
+extended,Roman Urdu,10,44,0
+extended,Roman Urdu / CNIC,3,13,0
+extended,Roman Urdu / PHONE,3,16,0
+extended,Roman Urdu / IBAN,2,9,0
+extended,Roman Urdu / SECRET,2,6,0
+extended,ALL,49,177,1

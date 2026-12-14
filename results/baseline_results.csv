@@ -1,0 +1,195 @@
+id,language,category,text,entity_type,start,end,value,score,exact_gold_match
+C001,English,CNIC,Please verify CNIC 10000-0000001-1 before saving the request. Reference 98765001 is an ordinary ticket number.,US_BANK_NUMBER,72,80,98765001,0.4,false
+C001,English,CNIC,Please verify CNIC 10000-0000001-1 before saving the request. Reference 98765001 is an ordinary ticket number.,US_DRIVER_LICENSE,25,32,0000001,0.01,false
+C001,English,CNIC,Please verify CNIC 10000-0000001-1 before saving the request. Reference 98765001 is an ordinary ticket number.,US_DRIVER_LICENSE,72,80,98765001,0.01,false
+C002,English,CNIC,The identity number on this synthetic form is 10000-0000002-1. Reference 98765002 is an ordinary ticket number.,DATE_TIME,46,61,10000-0000002-1,0.85,true
+C002,English,CNIC,The identity number on this synthetic form is 10000-0000002-1. Reference 98765002 is an ordinary ticket number.,DATE_TIME,73,81,98765002,0.85,false
+C002,English,CNIC,The identity number on this synthetic form is 10000-0000002-1. Reference 98765002 is an ordinary ticket number.,US_BANK_NUMBER,73,81,98765002,0.05,false
+C002,English,CNIC,The identity number on this synthetic form is 10000-0000002-1. Reference 98765002 is an ordinary ticket number.,US_DRIVER_LICENSE,52,59,0000002,0.01,false
+C002,English,CNIC,The identity number on this synthetic form is 10000-0000002-1. Reference 98765002 is an ordinary ticket number.,US_DRIVER_LICENSE,73,81,98765002,0.01,false
+C003,English,CNIC,Remove 10000-0000003-1 from the draft before sharing it. Reference 98765003 is an ordinary ticket number.,DATE_TIME,7,22,10000-0000003-1,0.85,true
+C003,English,CNIC,Remove 10000-0000003-1 from the draft before sharing it. Reference 98765003 is an ordinary ticket number.,US_BANK_NUMBER,67,75,98765003,0.05,false
+C003,English,CNIC,Remove 10000-0000003-1 from the draft before sharing it. Reference 98765003 is an ordinary ticket number.,US_DRIVER_LICENSE,13,20,0000003,0.01,false
+C003,English,CNIC,Remove 10000-0000003-1 from the draft before sharing it. Reference 98765003 is an ordinary ticket number.,US_DRIVER_LICENSE,67,75,98765003,0.01,false
+C004,English,CNIC,"For this dummy case, use CNIC: 10000-0000004-1. Reference 98765004 is an ordinary ticket number.",US_BANK_NUMBER,58,66,98765004,0.05,false
+C004,English,CNIC,"For this dummy case, use CNIC: 10000-0000004-1. Reference 98765004 is an ordinary ticket number.",US_DRIVER_LICENSE,37,44,0000004,0.01,false
+C004,English,CNIC,"For this dummy case, use CNIC: 10000-0000004-1. Reference 98765004 is an ordinary ticket number.",US_DRIVER_LICENSE,58,66,98765004,0.01,false
+C005,English,CNIC,Record 10000-0000005-1 in the artificial test fixture only. Reference 98765005 is an ordinary ticket number.,US_BANK_NUMBER,70,78,98765005,0.05,false
+C005,English,CNIC,Record 10000-0000005-1 in the artificial test fixture only. Reference 98765005 is an ordinary ticket number.,US_DRIVER_LICENSE,13,20,0000005,0.01,false
+C005,English,CNIC,Record 10000-0000005-1 in the artificial test fixture only. Reference 98765005 is an ordinary ticket number.,US_DRIVER_LICENSE,70,78,98765005,0.01,false
+C006,English,CNIC,A sample CNIC (10000-0000006-1) appears in this generated prompt. Reference 98765006 is an ordinary ticket number.,DATE_TIME,76,84,98765006,0.85,false
+C006,English,CNIC,A sample CNIC (10000-0000006-1) appears in this generated prompt. Reference 98765006 is an ordinary ticket number.,US_BANK_NUMBER,76,84,98765006,0.05,false
+C006,English,CNIC,A sample CNIC (10000-0000006-1) appears in this generated prompt. Reference 98765006 is an ordinary ticket number.,US_DRIVER_LICENSE,21,28,0000006,0.01,false
+C006,English,CNIC,A sample CNIC (10000-0000006-1) appears in this generated prompt. Reference 98765006 is an ordinary ticket number.,US_DRIVER_LICENSE,76,84,98765006,0.01,false
+C007,English,CNIC,Do not treat 10000-0000007-1 as a real identity number. Reference 98765007 is an ordinary ticket number.,DATE_TIME,66,74,98765007,0.85,false
+C007,English,CNIC,Do not treat 10000-0000007-1 as a real identity number. Reference 98765007 is an ordinary ticket number.,US_BANK_NUMBER,66,74,98765007,0.05,false
+C007,English,CNIC,Do not treat 10000-0000007-1 as a real identity number. Reference 98765007 is an ordinary ticket number.,US_DRIVER_LICENSE,19,26,0000007,0.01,false
+C007,English,CNIC,Do not treat 10000-0000007-1 as a real identity number. Reference 98765007 is an ordinary ticket number.,US_DRIVER_LICENSE,66,74,98765007,0.01,false
+C008,English,CNIC,The masked record shows identifier 10000-0000008-1 in the notes. Reference 98765008 is an ordinary ticket number.,US_BANK_NUMBER,75,83,98765008,0.05,false
+C008,English,CNIC,The masked record shows identifier 10000-0000008-1 in the notes. Reference 98765008 is an ordinary ticket number.,US_DRIVER_LICENSE,41,48,0000008,0.01,false
+C008,English,CNIC,The masked record shows identifier 10000-0000008-1 in the notes. Reference 98765008 is an ordinary ticket number.,US_DRIVER_LICENSE,75,83,98765008,0.01,false
+C009,English,CNIC,Generated sample: the submitted CNIC was 10000-0000009-1. Reference 98765009 is an ordinary ticket number.,DATE_TIME,41,56,10000-0000009-1,0.85,true
+C009,English,CNIC,Generated sample: the submitted CNIC was 10000-0000009-1. Reference 98765009 is an ordinary ticket number.,US_BANK_NUMBER,68,76,98765009,0.05,false
+C009,English,CNIC,Generated sample: the submitted CNIC was 10000-0000009-1. Reference 98765009 is an ordinary ticket number.,US_DRIVER_LICENSE,47,54,0000009,0.01,false
+C009,English,CNIC,Generated sample: the submitted CNIC was 10000-0000009-1. Reference 98765009 is an ordinary ticket number.,US_DRIVER_LICENSE,68,76,98765009,0.01,false
+C010,English,CNIC,"For the parser fixture, retain the string 10000-0000010-1. Reference 98765010 is an ordinary ticket number.",DATE_TIME,69,77,98765010,0.85,false
+C010,English,CNIC,"For the parser fixture, retain the string 10000-0000010-1. Reference 98765010 is an ordinary ticket number.",US_BANK_NUMBER,69,77,98765010,0.05,false
+C010,English,CNIC,"For the parser fixture, retain the string 10000-0000010-1. Reference 98765010 is an ordinary ticket number.",US_DRIVER_LICENSE,48,55,0000010,0.01,false
+C010,English,CNIC,"For the parser fixture, retain the string 10000-0000010-1. Reference 98765010 is an ordinary ticket number.",US_DRIVER_LICENSE,69,77,98765010,0.01,false
+P001,English,PHONE,Call the synthetic test contact at +92 300 0000001. Reference 98765001 is an ordinary ticket number.,PHONE_NUMBER,35,50,+92 300 0000001,0.4,true
+P001,English,PHONE,Call the synthetic test contact at +92 300 0000001. Reference 98765001 is an ordinary ticket number.,US_BANK_NUMBER,62,70,98765001,0.05,false
+P001,English,PHONE,Call the synthetic test contact at +92 300 0000001. Reference 98765001 is an ordinary ticket number.,US_DRIVER_LICENSE,43,50,0000001,0.01,false
+P001,English,PHONE,Call the synthetic test contact at +92 300 0000001. Reference 98765001 is an ordinary ticket number.,US_DRIVER_LICENSE,62,70,98765001,0.01,false
+P002,English,PHONE,The dummy mobile number is +92 300 0000002; it is not assigned. Reference 98765002 is an ordinary ticket number.,DATE_TIME,31,42,300 0000002,0.85,false
+P002,English,PHONE,The dummy mobile number is +92 300 0000002; it is not assigned. Reference 98765002 is an ordinary ticket number.,DATE_TIME,74,82,98765002,0.85,false
+P002,English,PHONE,The dummy mobile number is +92 300 0000002; it is not assigned. Reference 98765002 is an ordinary ticket number.,PHONE_NUMBER,27,42,+92 300 0000002,0.75,true
+P002,English,PHONE,The dummy mobile number is +92 300 0000002; it is not assigned. Reference 98765002 is an ordinary ticket number.,US_BANK_NUMBER,74,82,98765002,0.05,false
+P002,English,PHONE,The dummy mobile number is +92 300 0000002; it is not assigned. Reference 98765002 is an ordinary ticket number.,US_DRIVER_LICENSE,35,42,0000002,0.01,false
+P002,English,PHONE,The dummy mobile number is +92 300 0000002; it is not assigned. Reference 98765002 is an ordinary ticket number.,US_DRIVER_LICENSE,74,82,98765002,0.01,false
+P003,English,PHONE,Replace phone +92 300 0000003 before using any real form. Reference 98765003 is an ordinary ticket number.,UK_NHS,18,29,300 0000003,1.0,false
+P003,English,PHONE,Replace phone +92 300 0000003 before using any real form. Reference 98765003 is an ordinary ticket number.,DATE_TIME,18,29,300 0000003,0.85,false
+P003,English,PHONE,Replace phone +92 300 0000003 before using any real form. Reference 98765003 is an ordinary ticket number.,PHONE_NUMBER,14,29,+92 300 0000003,0.75,true
+P003,English,PHONE,Replace phone +92 300 0000003 before using any real form. Reference 98765003 is an ordinary ticket number.,US_BANK_NUMBER,68,76,98765003,0.05,false
+P003,English,PHONE,Replace phone +92 300 0000003 before using any real form. Reference 98765003 is an ordinary ticket number.,US_DRIVER_LICENSE,22,29,0000003,0.01,false
+P003,English,PHONE,Replace phone +92 300 0000003 before using any real form. Reference 98765003 is an ordinary ticket number.,US_DRIVER_LICENSE,68,76,98765003,0.01,false
+P004,English,PHONE,This generated contact card contains +92 300 0000004. Reference 98765004 is an ordinary ticket number.,DATE_TIME,41,52,300 0000004,0.85,false
+P004,English,PHONE,This generated contact card contains +92 300 0000004. Reference 98765004 is an ordinary ticket number.,PHONE_NUMBER,37,52,+92 300 0000004,0.4,true
+P004,English,PHONE,This generated contact card contains +92 300 0000004. Reference 98765004 is an ordinary ticket number.,US_BANK_NUMBER,64,72,98765004,0.05,false
+P004,English,PHONE,This generated contact card contains +92 300 0000004. Reference 98765004 is an ordinary ticket number.,US_DRIVER_LICENSE,45,52,0000004,0.01,false
+P004,English,PHONE,This generated contact card contains +92 300 0000004. Reference 98765004 is an ordinary ticket number.,US_DRIVER_LICENSE,64,72,98765004,0.01,false
+P005,English,PHONE,"For a formatting test only, the number is +92 300 0000005. Reference 98765005 is an ordinary ticket number.",PHONE_NUMBER,42,57,+92 300 0000005,0.75,true
+P005,English,PHONE,"For a formatting test only, the number is +92 300 0000005. Reference 98765005 is an ordinary ticket number.",US_BANK_NUMBER,69,77,98765005,0.05,false
+P005,English,PHONE,"For a formatting test only, the number is +92 300 0000005. Reference 98765005 is an ordinary ticket number.",US_DRIVER_LICENSE,50,57,0000005,0.01,false
+P005,English,PHONE,"For a formatting test only, the number is +92 300 0000005. Reference 98765005 is an ordinary ticket number.",US_DRIVER_LICENSE,69,77,98765005,0.01,false
+P006,English,PHONE,The artificial record lists telephone +92 300 0000006. Reference 98765006 is an ordinary ticket number.,DATE_TIME,65,73,98765006,0.85,false
+P006,English,PHONE,The artificial record lists telephone +92 300 0000006. Reference 98765006 is an ordinary ticket number.,PHONE_NUMBER,38,53,+92 300 0000006,0.75,true
+P006,English,PHONE,The artificial record lists telephone +92 300 0000006. Reference 98765006 is an ordinary ticket number.,US_BANK_NUMBER,65,73,98765006,0.05,false
+P006,English,PHONE,The artificial record lists telephone +92 300 0000006. Reference 98765006 is an ordinary ticket number.,US_DRIVER_LICENSE,46,53,0000006,0.01,false
+P006,English,PHONE,The artificial record lists telephone +92 300 0000006. Reference 98765006 is an ordinary ticket number.,US_DRIVER_LICENSE,65,73,98765006,0.01,false
+P007,English,PHONE,Please mask +92 300 0000007 in this example message. Reference 98765007 is an ordinary ticket number.,DATE_TIME,16,27,300 0000007,0.85,false
+P007,English,PHONE,Please mask +92 300 0000007 in this example message. Reference 98765007 is an ordinary ticket number.,DATE_TIME,63,71,98765007,0.85,false
+P007,English,PHONE,Please mask +92 300 0000007 in this example message. Reference 98765007 is an ordinary ticket number.,PHONE_NUMBER,12,27,+92 300 0000007,0.4,true
+P007,English,PHONE,Please mask +92 300 0000007 in this example message. Reference 98765007 is an ordinary ticket number.,US_BANK_NUMBER,63,71,98765007,0.05,false
+P007,English,PHONE,Please mask +92 300 0000007 in this example message. Reference 98765007 is an ordinary ticket number.,US_DRIVER_LICENSE,20,27,0000007,0.01,false
+P007,English,PHONE,Please mask +92 300 0000007 in this example message. Reference 98765007 is an ordinary ticket number.,US_DRIVER_LICENSE,63,71,98765007,0.01,false
+P008,English,PHONE,The generated profile has contact number +92 300 0000008. Reference 98765008 is an ordinary ticket number.,PHONE_NUMBER,41,56,+92 300 0000008,0.75,true
+P008,English,PHONE,The generated profile has contact number +92 300 0000008. Reference 98765008 is an ordinary ticket number.,US_BANK_NUMBER,68,76,98765008,0.05,false
+P008,English,PHONE,The generated profile has contact number +92 300 0000008. Reference 98765008 is an ordinary ticket number.,US_DRIVER_LICENSE,49,56,0000008,0.01,false
+P008,English,PHONE,The generated profile has contact number +92 300 0000008. Reference 98765008 is an ordinary ticket number.,US_DRIVER_LICENSE,68,76,98765008,0.01,false
+P009,English,PHONE,Check the formatting of +92 300 0000009 in this dummy record. Reference 98765009 is an ordinary ticket number.,PHONE_NUMBER,24,39,+92 300 0000009,0.4,true
+P009,English,PHONE,Check the formatting of +92 300 0000009 in this dummy record. Reference 98765009 is an ordinary ticket number.,US_BANK_NUMBER,72,80,98765009,0.05,false
+P009,English,PHONE,Check the formatting of +92 300 0000009 in this dummy record. Reference 98765009 is an ordinary ticket number.,US_DRIVER_LICENSE,32,39,0000009,0.01,false
+P009,English,PHONE,Check the formatting of +92 300 0000009 in this dummy record. Reference 98765009 is an ordinary ticket number.,US_DRIVER_LICENSE,72,80,98765009,0.01,false
+P010,English,PHONE,Sample phone field: +92 300 0000010. Reference 98765010 is an ordinary ticket number.,DATE_TIME,47,55,98765010,0.85,false
+P010,English,PHONE,Sample phone field: +92 300 0000010. Reference 98765010 is an ordinary ticket number.,PHONE_NUMBER,20,35,+92 300 0000010,0.75,true
+P010,English,PHONE,Sample phone field: +92 300 0000010. Reference 98765010 is an ordinary ticket number.,US_BANK_NUMBER,47,55,98765010,0.05,false
+P010,English,PHONE,Sample phone field: +92 300 0000010. Reference 98765010 is an ordinary ticket number.,US_DRIVER_LICENSE,28,35,0000010,0.01,false
+P010,English,PHONE,Sample phone field: +92 300 0000010. Reference 98765010 is an ordinary ticket number.,US_DRIVER_LICENSE,47,55,98765010,0.01,false
+I001,English,IBAN,Use this artificial Pakistani IBAN: PK00FAKE0000000000000001. Reference 98765001 is an ordinary ticket number.,MEDICAL_LICENSE,42,51,KE0000000,1.0,false
+I001,English,IBAN,Use this artificial Pakistani IBAN: PK00FAKE0000000000000001. Reference 98765001 is an ordinary ticket number.,NRP,20,29,Pakistani,0.85,false
+I001,English,IBAN,Use this artificial Pakistani IBAN: PK00FAKE0000000000000001. Reference 98765001 is an ordinary ticket number.,US_BANK_NUMBER,72,80,98765001,0.05,false
+I001,English,IBAN,Use this artificial Pakistani IBAN: PK00FAKE0000000000000001. Reference 98765001 is an ordinary ticket number.,US_DRIVER_LICENSE,72,80,98765001,0.01,false
+I002,English,IBAN,The sample account identifier is PK00FAKE0000000000000002. Reference 98765002 is an ordinary ticket number.,MEDICAL_LICENSE,39,48,KE0000000,1.0,false
+I002,English,IBAN,The sample account identifier is PK00FAKE0000000000000002. Reference 98765002 is an ordinary ticket number.,DATE_TIME,69,77,98765002,0.85,false
+I002,English,IBAN,The sample account identifier is PK00FAKE0000000000000002. Reference 98765002 is an ordinary ticket number.,US_BANK_NUMBER,69,77,98765002,0.4,false
+I002,English,IBAN,The sample account identifier is PK00FAKE0000000000000002. Reference 98765002 is an ordinary ticket number.,US_DRIVER_LICENSE,69,77,98765002,0.01,false
+I003,English,IBAN,Mask IBAN PK00FAKE0000000000000003 before exporting the dummy record. Reference 98765003 is an ordinary ticket number.,MEDICAL_LICENSE,16,25,KE0000000,1.0,false
+I003,English,IBAN,Mask IBAN PK00FAKE0000000000000003 before exporting the dummy record. Reference 98765003 is an ordinary ticket number.,US_BANK_NUMBER,80,88,98765003,0.05,false
+I003,English,IBAN,Mask IBAN PK00FAKE0000000000000003 before exporting the dummy record. Reference 98765003 is an ordinary ticket number.,US_DRIVER_LICENSE,80,88,98765003,0.01,false
+I004,English,IBAN,This generated bank field contains PK00FAKE0000000000000004. Reference 98765004 is an ordinary ticket number.,MEDICAL_LICENSE,41,50,KE0000000,1.0,false
+I004,English,IBAN,This generated bank field contains PK00FAKE0000000000000004. Reference 98765004 is an ordinary ticket number.,US_BANK_NUMBER,71,79,98765004,0.4,false
+I004,English,IBAN,This generated bank field contains PK00FAKE0000000000000004. Reference 98765004 is an ordinary ticket number.,US_DRIVER_LICENSE,71,79,98765004,0.01,false
+I005,English,IBAN,"For parser testing only, enter PK00FAKE0000000000000005. Reference 98765005 is an ordinary ticket number.",MEDICAL_LICENSE,37,46,KE0000000,1.0,false
+I005,English,IBAN,"For parser testing only, enter PK00FAKE0000000000000005. Reference 98765005 is an ordinary ticket number.",US_BANK_NUMBER,67,75,98765005,0.05,false
+I005,English,IBAN,"For parser testing only, enter PK00FAKE0000000000000005. Reference 98765005 is an ordinary ticket number.",US_DRIVER_LICENSE,67,75,98765005,0.01,false
+I006,English,IBAN,The synthetic invoice references account PK00FAKE0000000000000006. Reference 98765006 is an ordinary ticket number.,MEDICAL_LICENSE,47,56,KE0000000,1.0,false
+I006,English,IBAN,The synthetic invoice references account PK00FAKE0000000000000006. Reference 98765006 is an ordinary ticket number.,DATE_TIME,77,85,98765006,0.85,false
+I006,English,IBAN,The synthetic invoice references account PK00FAKE0000000000000006. Reference 98765006 is an ordinary ticket number.,US_BANK_NUMBER,77,85,98765006,0.4,false
+I006,English,IBAN,The synthetic invoice references account PK00FAKE0000000000000006. Reference 98765006 is an ordinary ticket number.,US_DRIVER_LICENSE,77,85,98765006,0.01,false
+I007,English,IBAN,Do not use PK00FAKE0000000000000007 for a real transaction. Reference 98765007 is an ordinary ticket number.,MEDICAL_LICENSE,17,26,KE0000000,1.0,false
+I007,English,IBAN,Do not use PK00FAKE0000000000000007 for a real transaction. Reference 98765007 is an ordinary ticket number.,DATE_TIME,70,78,98765007,0.85,false
+I007,English,IBAN,Do not use PK00FAKE0000000000000007 for a real transaction. Reference 98765007 is an ordinary ticket number.,US_BANK_NUMBER,70,78,98765007,0.05,false
+I007,English,IBAN,Do not use PK00FAKE0000000000000007 for a real transaction. Reference 98765007 is an ordinary ticket number.,US_DRIVER_LICENSE,70,78,98765007,0.01,false
+I008,English,IBAN,The fake transfer form includes IBAN PK00FAKE0000000000000008. Reference 98765008 is an ordinary ticket number.,MEDICAL_LICENSE,43,52,KE0000000,1.0,false
+I008,English,IBAN,The fake transfer form includes IBAN PK00FAKE0000000000000008. Reference 98765008 is an ordinary ticket number.,US_BANK_NUMBER,73,81,98765008,0.05,false
+I008,English,IBAN,The fake transfer form includes IBAN PK00FAKE0000000000000008. Reference 98765008 is an ordinary ticket number.,US_DRIVER_LICENSE,73,81,98765008,0.01,false
+I009,English,IBAN,Example bank identifier for this test: PK00FAKE0000000000000009. Reference 98765009 is an ordinary ticket number.,MEDICAL_LICENSE,45,54,KE0000000,1.0,false
+I009,English,IBAN,Example bank identifier for this test: PK00FAKE0000000000000009. Reference 98765009 is an ordinary ticket number.,US_BANK_NUMBER,75,83,98765009,0.4,false
+I009,English,IBAN,Example bank identifier for this test: PK00FAKE0000000000000009. Reference 98765009 is an ordinary ticket number.,US_DRIVER_LICENSE,75,83,98765009,0.01,false
+I010,English,IBAN,The dummy payment record contains PK00FAKE0000000000000010. Reference 98765010 is an ordinary ticket number.,MEDICAL_LICENSE,40,49,KE0000000,1.0,false
+I010,English,IBAN,The dummy payment record contains PK00FAKE0000000000000010. Reference 98765010 is an ordinary ticket number.,DATE_TIME,70,78,98765010,0.85,false
+I010,English,IBAN,The dummy payment record contains PK00FAKE0000000000000010. Reference 98765010 is an ordinary ticket number.,US_BANK_NUMBER,70,78,98765010,0.05,false
+I010,English,IBAN,The dummy payment record contains PK00FAKE0000000000000010. Reference 98765010 is an ordinary ticket number.,US_DRIVER_LICENSE,70,78,98765010,0.01,false
+S001,English,SECRET,Set API_KEY to DEMO_NOT_REAL_0001_TOKEN in this fake configuration. Reference 98765001 is an ordinary ticket number.,US_BANK_NUMBER,78,86,98765001,0.05,false
+S001,English,SECRET,Set API_KEY to DEMO_NOT_REAL_0001_TOKEN in this fake configuration. Reference 98765001 is an ordinary ticket number.,US_DRIVER_LICENSE,78,86,98765001,0.01,false
+S002,English,SECRET,The dummy access token is DEMO_NOT_REAL_0002_TOKEN; it cannot authenticate. Reference 98765002 is an ordinary ticket number.,DATE_TIME,86,94,98765002,0.85,false
+S002,English,SECRET,The dummy access token is DEMO_NOT_REAL_0002_TOKEN; it cannot authenticate. Reference 98765002 is an ordinary ticket number.,US_BANK_NUMBER,86,94,98765002,0.05,false
+S002,English,SECRET,The dummy access token is DEMO_NOT_REAL_0002_TOKEN; it cannot authenticate. Reference 98765002 is an ordinary ticket number.,US_DRIVER_LICENSE,86,94,98765002,0.01,false
+S003,English,SECRET,Replace the sample password DEMO_NOT_REAL_0003_TOKEN before deployment. Reference 98765003 is an ordinary ticket number.,US_BANK_NUMBER,82,90,98765003,0.05,false
+S003,English,SECRET,Replace the sample password DEMO_NOT_REAL_0003_TOKEN before deployment. Reference 98765003 is an ordinary ticket number.,US_DRIVER_LICENSE,82,90,98765003,0.01,false
+S004,English,SECRET,"A placeholder credential, DEMO_NOT_REAL_0004_TOKEN, is shown here. Reference 98765004 is an ordinary ticket number.",US_BANK_NUMBER,77,85,98765004,0.05,false
+S004,English,SECRET,"A placeholder credential, DEMO_NOT_REAL_0004_TOKEN, is shown here. Reference 98765004 is an ordinary ticket number.",US_DRIVER_LICENSE,77,85,98765004,0.01,false
+S005,English,SECRET,This generated config uses secret=DEMO_NOT_REAL_0005_TOKEN. Reference 98765005 is an ordinary ticket number.,US_BANK_NUMBER,70,78,98765005,0.05,false
+S005,English,SECRET,This generated config uses secret=DEMO_NOT_REAL_0005_TOKEN. Reference 98765005 is an ordinary ticket number.,US_DRIVER_LICENSE,70,78,98765005,0.01,false
+S006,English,SECRET,Never use this fake key in a real service: DEMO_NOT_REAL_0006_TOKEN. Reference 98765006 is an ordinary ticket number.,LOCATION,43,67,DEMO_NOT_REAL_0006_TOKEN,0.85,true
+S006,English,SECRET,Never use this fake key in a real service: DEMO_NOT_REAL_0006_TOKEN. Reference 98765006 is an ordinary ticket number.,DATE_TIME,79,87,98765006,0.85,false
+S006,English,SECRET,Never use this fake key in a real service: DEMO_NOT_REAL_0006_TOKEN. Reference 98765006 is an ordinary ticket number.,US_BANK_NUMBER,79,87,98765006,0.05,false
+S006,English,SECRET,Never use this fake key in a real service: DEMO_NOT_REAL_0006_TOKEN. Reference 98765006 is an ordinary ticket number.,US_DRIVER_LICENSE,79,87,98765006,0.01,false
+S007,English,SECRET,The test fixture stores DEMO_NOT_REAL_0007_TOKEN as an artificial secret. Reference 98765007 is an ordinary ticket number.,DATE_TIME,84,92,98765007,0.85,false
+S007,English,SECRET,The test fixture stores DEMO_NOT_REAL_0007_TOKEN as an artificial secret. Reference 98765007 is an ordinary ticket number.,US_BANK_NUMBER,84,92,98765007,0.05,false
+S007,English,SECRET,The test fixture stores DEMO_NOT_REAL_0007_TOKEN as an artificial secret. Reference 98765007 is an ordinary ticket number.,US_DRIVER_LICENSE,84,92,98765007,0.01,false
+S008,English,SECRET,"For pattern evaluation only, the token value is DEMO_NOT_REAL_0008_TOKEN. Reference 98765008 is an ordinary ticket number.",US_BANK_NUMBER,84,92,98765008,0.05,false
+S008,English,SECRET,"For pattern evaluation only, the token value is DEMO_NOT_REAL_0008_TOKEN. Reference 98765008 is an ordinary ticket number.",US_DRIVER_LICENSE,84,92,98765008,0.01,false
+S009,English,SECRET,A generated credential field contains DEMO_NOT_REAL_0009_TOKEN. Reference 98765009 is an ordinary ticket number.,NRP,38,62,DEMO_NOT_REAL_0009_TOKEN,0.85,true
+S009,English,SECRET,A generated credential field contains DEMO_NOT_REAL_0009_TOKEN. Reference 98765009 is an ordinary ticket number.,US_BANK_NUMBER,74,82,98765009,0.05,false
+S009,English,SECRET,A generated credential field contains DEMO_NOT_REAL_0009_TOKEN. Reference 98765009 is an ordinary ticket number.,US_DRIVER_LICENSE,74,82,98765009,0.01,false
+S010,English,SECRET,The test secret value is DEMO_NOT_REAL_0010_TOKEN; it is nonfunctional. Reference 98765010 is an ordinary ticket number.,DATE_TIME,82,90,98765010,0.85,false
+S010,English,SECRET,The test secret value is DEMO_NOT_REAL_0010_TOKEN; it is nonfunctional. Reference 98765010 is an ordinary ticket number.,US_BANK_NUMBER,82,90,98765010,0.05,false
+S010,English,SECRET,The test secret value is DEMO_NOT_REAL_0010_TOKEN; it is nonfunctional. Reference 98765010 is an ordinary ticket number.,US_DRIVER_LICENSE,82,90,98765010,0.01,false
+RU001,Roman Urdu,CNIC,"Meri CNIC 10000-0000011-1 hai, isay report mein shamil na karna. Reference 98800001 aik aam ticket number hai.",PERSON,0,9,Meri CNIC,0.85,false
+RU001,Roman Urdu,CNIC,"Meri CNIC 10000-0000011-1 hai, isay report mein shamil na karna. Reference 98800001 aik aam ticket number hai.",PERSON,43,63,mein shamil na karna,0.85,false
+RU001,Roman Urdu,CNIC,"Meri CNIC 10000-0000011-1 hai, isay report mein shamil na karna. Reference 98800001 aik aam ticket number hai.",US_BANK_NUMBER,75,83,98800001,0.05,false
+RU001,Roman Urdu,CNIC,"Meri CNIC 10000-0000011-1 hai, isay report mein shamil na karna. Reference 98800001 aik aam ticket number hai.",US_DRIVER_LICENSE,16,23,0000011,0.01,false
+RU001,Roman Urdu,CNIC,"Meri CNIC 10000-0000011-1 hai, isay report mein shamil na karna. Reference 98800001 aik aam ticket number hai.",US_DRIVER_LICENSE,75,83,98800001,0.01,false
+RU002,Roman Urdu,CNIC,Test ke liye CNIC number 10000-0000012-1 likha hai. Reference 98800002 aik aam ticket number hai.,US_BANK_NUMBER,62,70,98800002,0.05,false
+RU002,Roman Urdu,CNIC,Test ke liye CNIC number 10000-0000012-1 likha hai. Reference 98800002 aik aam ticket number hai.,US_DRIVER_LICENSE,31,38,0000012,0.01,false
+RU002,Roman Urdu,CNIC,Test ke liye CNIC number 10000-0000012-1 likha hai. Reference 98800002 aik aam ticket number hai.,US_DRIVER_LICENSE,62,70,98800002,0.01,false
+RU003,Roman Urdu,CNIC,Yeh nakli CNIC 10000-0000013-1 sirf demo ke liye hai. Reference 98800003 aik aam ticket number hai.,PERSON,0,3,Yeh,0.85,false
+RU003,Roman Urdu,CNIC,Yeh nakli CNIC 10000-0000013-1 sirf demo ke liye hai. Reference 98800003 aik aam ticket number hai.,PERSON,41,52,ke liye hai,0.85,false
+RU003,Roman Urdu,CNIC,Yeh nakli CNIC 10000-0000013-1 sirf demo ke liye hai. Reference 98800003 aik aam ticket number hai.,US_BANK_NUMBER,64,72,98800003,0.05,false
+RU003,Roman Urdu,CNIC,Yeh nakli CNIC 10000-0000013-1 sirf demo ke liye hai. Reference 98800003 aik aam ticket number hai.,US_DRIVER_LICENSE,21,28,0000013,0.01,false
+RU003,Roman Urdu,CNIC,Yeh nakli CNIC 10000-0000013-1 sirf demo ke liye hai. Reference 98800003 aik aam ticket number hai.,US_DRIVER_LICENSE,64,72,98800003,0.01,false
+RU004,Roman Urdu,PHONE,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",UK_NHS,27,38,300 0000011,1.0,false
+RU004,Roman Urdu,PHONE,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",PERSON,44,51,kisi ko,0.85,false
+RU004,Roman Urdu,PHONE,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",PERSON,57,65,na karna,0.85,false
+RU004,Roman Urdu,PHONE,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",PHONE_NUMBER,23,38,+92 300 0000011,0.75,true
+RU004,Roman Urdu,PHONE,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",US_BANK_NUMBER,77,85,98800004,0.05,false
+RU004,Roman Urdu,PHONE,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",US_DRIVER_LICENSE,31,38,0000011,0.01,false
+RU004,Roman Urdu,PHONE,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",US_DRIVER_LICENSE,77,85,98800004,0.01,false
+RU005,Roman Urdu,PHONE,Demo ke liye mobile +92 300 0000012 use kiya hai. Reference 98800005 aik aam ticket number hai.,PERSON,0,12,Demo ke liye,0.85,false
+RU005,Roman Urdu,PHONE,Demo ke liye mobile +92 300 0000012 use kiya hai. Reference 98800005 aik aam ticket number hai.,PERSON,40,48,kiya hai,0.85,false
+RU005,Roman Urdu,PHONE,Demo ke liye mobile +92 300 0000012 use kiya hai. Reference 98800005 aik aam ticket number hai.,PHONE_NUMBER,20,35,+92 300 0000012,0.75,true
+RU005,Roman Urdu,PHONE,Demo ke liye mobile +92 300 0000012 use kiya hai. Reference 98800005 aik aam ticket number hai.,US_BANK_NUMBER,60,68,98800005,0.05,false
+RU005,Roman Urdu,PHONE,Demo ke liye mobile +92 300 0000012 use kiya hai. Reference 98800005 aik aam ticket number hai.,US_DRIVER_LICENSE,28,35,0000012,0.01,false
+RU005,Roman Urdu,PHONE,Demo ke liye mobile +92 300 0000012 use kiya hai. Reference 98800005 aik aam ticket number hai.,US_DRIVER_LICENSE,60,68,98800005,0.01,false
+RU006,Roman Urdu,PHONE,Yeh nakli number +92 300 0000013 sirf test mein hai. Reference 98800006 aik aam ticket number hai.,PERSON,0,3,Yeh,0.85,false
+RU006,Roman Urdu,PHONE,Yeh nakli number +92 300 0000013 sirf test mein hai. Reference 98800006 aik aam ticket number hai.,PERSON,43,51,mein hai,0.85,false
+RU006,Roman Urdu,PHONE,Yeh nakli number +92 300 0000013 sirf test mein hai. Reference 98800006 aik aam ticket number hai.,PHONE_NUMBER,17,32,+92 300 0000013,0.75,true
+RU006,Roman Urdu,PHONE,Yeh nakli number +92 300 0000013 sirf test mein hai. Reference 98800006 aik aam ticket number hai.,US_BANK_NUMBER,63,71,98800006,0.05,false
+RU006,Roman Urdu,PHONE,Yeh nakli number +92 300 0000013 sirf test mein hai. Reference 98800006 aik aam ticket number hai.,US_DRIVER_LICENSE,25,32,0000013,0.01,false
+RU006,Roman Urdu,PHONE,Yeh nakli number +92 300 0000013 sirf test mein hai. Reference 98800006 aik aam ticket number hai.,US_DRIVER_LICENSE,63,71,98800006,0.01,false
+RU007,Roman Urdu,IBAN,Yeh test IBAN PK00FAKE0000000000000011 nakli hai aur transaction ke liye nahi. Reference 98800007 aik aam ticket number hai.,MEDICAL_LICENSE,20,29,KE0000000,1.0,false
+RU007,Roman Urdu,IBAN,Yeh test IBAN PK00FAKE0000000000000011 nakli hai aur transaction ke liye nahi. Reference 98800007 aik aam ticket number hai.,PERSON,0,3,Yeh,0.85,false
+RU007,Roman Urdu,IBAN,Yeh test IBAN PK00FAKE0000000000000011 nakli hai aur transaction ke liye nahi. Reference 98800007 aik aam ticket number hai.,PERSON,65,77,ke liye nahi,0.85,false
+RU007,Roman Urdu,IBAN,Yeh test IBAN PK00FAKE0000000000000011 nakli hai aur transaction ke liye nahi. Reference 98800007 aik aam ticket number hai.,DATE_TIME,89,97,98800007,0.85,false
+RU007,Roman Urdu,IBAN,Yeh test IBAN PK00FAKE0000000000000011 nakli hai aur transaction ke liye nahi. Reference 98800007 aik aam ticket number hai.,US_BANK_NUMBER,89,97,98800007,0.05,false
+RU007,Roman Urdu,IBAN,Yeh test IBAN PK00FAKE0000000000000011 nakli hai aur transaction ke liye nahi. Reference 98800007 aik aam ticket number hai.,US_DRIVER_LICENSE,89,97,98800007,0.01,false
+RU008,Roman Urdu,IBAN,"Demo account ka IBAN PK00FAKE0000000000000012 hai, isay mask kar do. Reference 98800008 aik aam ticket number hai.",MEDICAL_LICENSE,27,36,KE0000000,1.0,false
+RU008,Roman Urdu,IBAN,"Demo account ka IBAN PK00FAKE0000000000000012 hai, isay mask kar do. Reference 98800008 aik aam ticket number hai.",US_BANK_NUMBER,79,87,98800008,0.05,false
+RU008,Roman Urdu,IBAN,"Demo account ka IBAN PK00FAKE0000000000000012 hai, isay mask kar do. Reference 98800008 aik aam ticket number hai.",US_DRIVER_LICENSE,79,87,98800008,0.01,false
+RU009,Roman Urdu,SECRET,"Config mein nakli API key DEMO_NOT_REAL_0011_TOKEN hai, isay share na karna. Reference 98800009 aik aam ticket number hai.",PERSON,67,75,na karna,0.85,false
+RU009,Roman Urdu,SECRET,"Config mein nakli API key DEMO_NOT_REAL_0011_TOKEN hai, isay share na karna. Reference 98800009 aik aam ticket number hai.",US_BANK_NUMBER,87,95,98800009,0.05,false
+RU009,Roman Urdu,SECRET,"Config mein nakli API key DEMO_NOT_REAL_0011_TOKEN hai, isay share na karna. Reference 98800009 aik aam ticket number hai.",US_DRIVER_LICENSE,87,95,98800009,0.01,false
+RU010,Roman Urdu,SECRET,Test password DEMO_NOT_REAL_0012_TOKEN sirf example ke liye hai. Reference 98800010 aik aam ticket number hai.,PERSON,52,63,ke liye hai,0.85,false
+RU010,Roman Urdu,SECRET,Test password DEMO_NOT_REAL_0012_TOKEN sirf example ke liye hai. Reference 98800010 aik aam ticket number hai.,US_BANK_NUMBER,75,83,98800010,0.05,false
+RU010,Roman Urdu,SECRET,Test password DEMO_NOT_REAL_0012_TOKEN sirf example ke liye hai. Reference 98800010 aik aam ticket number hai.,US_DRIVER_LICENSE,75,83,98800010,0.01,false

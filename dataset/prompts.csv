@@ -1,0 +1,51 @@
+id,text,language,category,test_group,gold_value,gold_start,gold_end,synthetic
+C001,Please verify CNIC 10000-0000001-1 before saving the request. Reference 98765001 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000001-1,19,34,true
+C002,The identity number on this synthetic form is 10000-0000002-1. Reference 98765002 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000002-1,46,61,true
+C003,Remove 10000-0000003-1 from the draft before sharing it. Reference 98765003 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000003-1,7,22,true
+C004,"For this dummy case, use CNIC: 10000-0000004-1. Reference 98765004 is an ordinary ticket number.",English,CNIC,CNIC,10000-0000004-1,31,46,true
+C005,Record 10000-0000005-1 in the artificial test fixture only. Reference 98765005 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000005-1,7,22,true
+C006,A sample CNIC (10000-0000006-1) appears in this generated prompt. Reference 98765006 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000006-1,15,30,true
+C007,Do not treat 10000-0000007-1 as a real identity number. Reference 98765007 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000007-1,13,28,true
+C008,The masked record shows identifier 10000-0000008-1 in the notes. Reference 98765008 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000008-1,35,50,true
+C009,Generated sample: the submitted CNIC was 10000-0000009-1. Reference 98765009 is an ordinary ticket number.,English,CNIC,CNIC,10000-0000009-1,41,56,true
+C010,"For the parser fixture, retain the string 10000-0000010-1. Reference 98765010 is an ordinary ticket number.",English,CNIC,CNIC,10000-0000010-1,42,57,true
+P001,Call the synthetic test contact at +92 300 0000001. Reference 98765001 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000001,35,50,true
+P002,The dummy mobile number is +92 300 0000002; it is not assigned. Reference 98765002 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000002,27,42,true
+P003,Replace phone +92 300 0000003 before using any real form. Reference 98765003 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000003,14,29,true
+P004,This generated contact card contains +92 300 0000004. Reference 98765004 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000004,37,52,true
+P005,"For a formatting test only, the number is +92 300 0000005. Reference 98765005 is an ordinary ticket number.",English,PHONE,PHONE,+92 300 0000005,42,57,true
+P006,The artificial record lists telephone +92 300 0000006. Reference 98765006 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000006,38,53,true
+P007,Please mask +92 300 0000007 in this example message. Reference 98765007 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000007,12,27,true
+P008,The generated profile has contact number +92 300 0000008. Reference 98765008 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000008,41,56,true
+P009,Check the formatting of +92 300 0000009 in this dummy record. Reference 98765009 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000009,24,39,true
+P010,Sample phone field: +92 300 0000010. Reference 98765010 is an ordinary ticket number.,English,PHONE,PHONE,+92 300 0000010,20,35,true
+I001,Use this artificial Pakistani IBAN: PK00FAKE0000000000000001. Reference 98765001 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000001,36,60,true
+I002,The sample account identifier is PK00FAKE0000000000000002. Reference 98765002 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000002,33,57,true
+I003,Mask IBAN PK00FAKE0000000000000003 before exporting the dummy record. Reference 98765003 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000003,10,34,true
+I004,This generated bank field contains PK00FAKE0000000000000004. Reference 98765004 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000004,35,59,true
+I005,"For parser testing only, enter PK00FAKE0000000000000005. Reference 98765005 is an ordinary ticket number.",English,IBAN,IBAN,PK00FAKE0000000000000005,31,55,true
+I006,The synthetic invoice references account PK00FAKE0000000000000006. Reference 98765006 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000006,41,65,true
+I007,Do not use PK00FAKE0000000000000007 for a real transaction. Reference 98765007 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000007,11,35,true
+I008,The fake transfer form includes IBAN PK00FAKE0000000000000008. Reference 98765008 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000008,37,61,true
+I009,Example bank identifier for this test: PK00FAKE0000000000000009. Reference 98765009 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000009,39,63,true
+I010,The dummy payment record contains PK00FAKE0000000000000010. Reference 98765010 is an ordinary ticket number.,English,IBAN,IBAN,PK00FAKE0000000000000010,34,58,true
+S001,Set API_KEY to DEMO_NOT_REAL_0001_TOKEN in this fake configuration. Reference 98765001 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0001_TOKEN,15,39,true
+S002,The dummy access token is DEMO_NOT_REAL_0002_TOKEN; it cannot authenticate. Reference 98765002 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0002_TOKEN,26,50,true
+S003,Replace the sample password DEMO_NOT_REAL_0003_TOKEN before deployment. Reference 98765003 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0003_TOKEN,28,52,true
+S004,"A placeholder credential, DEMO_NOT_REAL_0004_TOKEN, is shown here. Reference 98765004 is an ordinary ticket number.",English,SECRET,SECRET,DEMO_NOT_REAL_0004_TOKEN,26,50,true
+S005,This generated config uses secret=DEMO_NOT_REAL_0005_TOKEN. Reference 98765005 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0005_TOKEN,34,58,true
+S006,Never use this fake key in a real service: DEMO_NOT_REAL_0006_TOKEN. Reference 98765006 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0006_TOKEN,43,67,true
+S007,The test fixture stores DEMO_NOT_REAL_0007_TOKEN as an artificial secret. Reference 98765007 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0007_TOKEN,24,48,true
+S008,"For pattern evaluation only, the token value is DEMO_NOT_REAL_0008_TOKEN. Reference 98765008 is an ordinary ticket number.",English,SECRET,SECRET,DEMO_NOT_REAL_0008_TOKEN,48,72,true
+S009,A generated credential field contains DEMO_NOT_REAL_0009_TOKEN. Reference 98765009 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0009_TOKEN,38,62,true
+S010,The test secret value is DEMO_NOT_REAL_0010_TOKEN; it is nonfunctional. Reference 98765010 is an ordinary ticket number.,English,SECRET,SECRET,DEMO_NOT_REAL_0010_TOKEN,25,49,true
+RU001,"Meri CNIC 10000-0000011-1 hai, isay report mein shamil na karna. Reference 98800001 aik aam ticket number hai.",Roman Urdu,CNIC,MIXED_ROMAN_URDU,10000-0000011-1,10,25,true
+RU002,Test ke liye CNIC number 10000-0000012-1 likha hai. Reference 98800002 aik aam ticket number hai.,Roman Urdu,CNIC,MIXED_ROMAN_URDU,10000-0000012-1,25,40,true
+RU003,Yeh nakli CNIC 10000-0000013-1 sirf demo ke liye hai. Reference 98800003 aik aam ticket number hai.,Roman Urdu,CNIC,MIXED_ROMAN_URDU,10000-0000013-1,15,30,true
+RU004,"Mera test phone number +92 300 0000011 hai, kisi ko call na karna. Reference 98800004 aik aam ticket number hai.",Roman Urdu,PHONE,MIXED_ROMAN_URDU,+92 300 0000011,23,38,true
+RU005,Demo ke liye mobile +92 300 0000012 use kiya hai. Reference 98800005 aik aam ticket number hai.,Roman Urdu,PHONE,MIXED_ROMAN_URDU,+92 300 0000012,20,35,true
+RU006,Yeh nakli number +92 300 0000013 sirf test mein hai. Reference 98800006 aik aam ticket number hai.,Roman Urdu,PHONE,MIXED_ROMAN_URDU,+92 300 0000013,17,32,true
+RU007,Yeh test IBAN PK00FAKE0000000000000011 nakli hai aur transaction ke liye nahi. Reference 98800007 aik aam ticket number hai.,Roman Urdu,IBAN,MIXED_ROMAN_URDU,PK00FAKE0000000000000011,14,38,true
+RU008,"Demo account ka IBAN PK00FAKE0000000000000012 hai, isay mask kar do. Reference 98800008 aik aam ticket number hai.",Roman Urdu,IBAN,MIXED_ROMAN_URDU,PK00FAKE0000000000000012,21,45,true
+RU009,"Config mein nakli API key DEMO_NOT_REAL_0011_TOKEN hai, isay share na karna. Reference 98800009 aik aam ticket number hai.",Roman Urdu,SECRET,MIXED_ROMAN_URDU,DEMO_NOT_REAL_0011_TOKEN,26,50,true
+RU010,Test password DEMO_NOT_REAL_0012_TOKEN sirf example ke liye hai. Reference 98800010 aik aam ticket number hai.,Roman Urdu,SECRET,MIXED_ROMAN_URDU,DEMO_NOT_REAL_0012_TOKEN,14,38,true
