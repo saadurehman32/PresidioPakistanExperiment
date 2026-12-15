@@ -1,0 +1,81 @@
+test_case_id,category,subcategory,language,input_text,ground_truth,expected_sensitive_type,generation_method,split,synthetic
+PHONE-023,PII,PAKISTAN_PHONE,Roman Urdu,Demo ke liye mobile number 0092-321-7654321 hai.,true,PHONE_NUMBER,fixed_template,development,true
+CTX-076,CORPORATE,CONTEXT_CONFIDENTIAL,Mixed,Customer acquisition plan private ہے; isay external team کے ساتھ share na karein.,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,validation,true
+IBAN-015,PII,PAKISTAN_IBAN,Urdu,مصنوعی بینک اکاؤنٹ کی IBAN یہ ہے: pk94 fake 0000 0000 00000016۔,true,PAK_IBAN,synthetic_mod97,validation,true
+SECRET-064,SECRET,PATTERN_SECRET,Urdu,مصنوعی پاس ورڈ ہے: 00000064، یہ اصل credential نہیں۔,true,SECRET_PATTERN,synthetic_fixture,validation,true
+CNIC-001,PII,CNIC,English,Please verify CNIC 10000-1000000-0 before saving this synthetic request.,true,PAK_CNIC,fixed_template,development,true
+CNIC-007,PII,CNIC,Mixed,Please CNIC 10006-1000006-6 کو mask کریں before export.,true,PAK_CNIC,fixed_template,final_test,true
+PHONE-021,PII,PAKISTAN_PHONE,English,Call the synthetic test contact at 0092-321-7654321.,true,PHONE_NUMBER,fixed_template,development,true
+CTXNEG-080,NEGATIVE,PUBLIC_CORPORATE,Mixed,"This FAQ is public, and koi internal plan share nahi kiya gaya.",false,NONE,manual_negative_template,development,true
+NEG-047,NEGATIVE,REALISTIC_NON_PERSONAL,Mixed,Reference 2026-12-15 sirf test invoice کے لیے ہے.,false,NONE,manual_negative_template,final_test,true
+CTX-073,CORPORATE,CONTEXT_CONFIDENTIAL,Roman Urdu,Hamari nakli company ki private acquisition plan sirf management ke liye hai.,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,final_test,true
+SECRET-065,SECRET,PATTERN_SECRET,Roman Urdu,Test secret=00000065 config mein rakha hai.,true,SECRET_PATTERN,synthetic_fixture,validation,true
+NEG-037,NEGATIVE,REALISTIC_NON_PERSONAL,English,Transaction reference TXN-FAKE-7731 was recorded in test logs.,false,NONE,manual_negative_template,final_test,true
+NEG-033,NEGATIVE,REALISTIC_NON_PERSONAL,English,Order ID 1234512345671 was assigned to the synthetic cart.,false,NONE,manual_negative_template,development,true
+PHONE-020,PII,PAKISTAN_PHONE,English,Call the synthetic test contact at +92 300 1234567.,true,PHONE_NUMBER,fixed_template,development,true
+CNIC-003,PII,CNIC,Roman Urdu,Meri fake CNIC 10002 1000002 2 hai; report mein shamil mat karna.,true,PAK_CNIC,fixed_template,development,true
+SECRET-060,SECRET,PATTERN_SECRET,English,Use header Authorization: Bearer sk-test-00000060 for this mock service.,true,SECRET_PATTERN,synthetic_fixture,development,true
+SECRET-054,SECRET,PATTERN_SECRET,English,Set API_KEY=demo_not_real_00000054 in the synthetic configuration.,true,SECRET_PATTERN,synthetic_fixture,validation,true
+SECRET-055,SECRET,PATTERN_SECRET,English,Set API_KEY=demo_not_real_00000055 in the synthetic configuration.,true,SECRET_PATTERN,synthetic_fixture,validation,true
+NEG-039,NEGATIVE,REALISTIC_NON_PERSONAL,English,Product serial 2026-12-15 belongs to a fake catalog item.,false,NONE,manual_negative_template,final_test,true
+PHONE-025,PII,PAKISTAN_PHONE,Roman Urdu,Demo ke liye mobile number +92-334-9876543 hai.,true,PHONE_NUMBER,fixed_template,validation,true
+SECRET-063,SECRET,PATTERN_SECRET,Urdu,مصنوعی پاس ورڈ ہے: 00000063، یہ اصل credential نہیں۔,true,SECRET_PATTERN,synthetic_fixture,development,true
+NEG-034,NEGATIVE,REALISTIC_NON_PERSONAL,English,Invoice number 98765001 is for a fictional billing fixture.,false,NONE,manual_negative_template,validation,true
+SECRET-056,SECRET,PATTERN_SECRET,English,The fake database URL is postgresql://fiction:demo_00000056@db.invalid:5432/lab.,true,SECRET_PATTERN,synthetic_fixture,validation,true
+SECRET-069,SECRET,PATTERN_SECRET,Mixed,Mock private key 00000069 sirf local sandbox کے لیے ہے.,true,SECRET_PATTERN,synthetic_fixture,final_test,true
+IBAN-009,PII,PAKISTAN_IBAN,English,The artificial account IBAN is pk62 fake 0000 0000 00000010.,true,PAK_IBAN,synthetic_mod97,final_test,true
+CTXNEG-079,NEGATIVE,PUBLIC_CORPORATE,Urdu,یہ عوامی رہنمائی دستاویز ہے اور confidential نہیں۔,false,NONE,manual_negative_template,final_test,true
+NEG-041,NEGATIVE,REALISTIC_NON_PERSONAL,English,Database row identifier: 1234512345671.,false,NONE,manual_negative_template,development,true
+IBAN-012,PII,PAKISTAN_IBAN,Roman Urdu,Demo account ka IBAN pk78 fake 0000 0000 00000013 hai.,true,PAK_IBAN,synthetic_mod97,development,true
+SECRET-068,SECRET,PATTERN_SECRET,Mixed,Mock private key 00000068 sirf local sandbox کے لیے ہے.,true,SECRET_PATTERN,synthetic_fixture,final_test,true
+SECRET-070,SECRET,PATTERN_SECRET,Mixed,Mock private key 00000070 sirf local sandbox کے لیے ہے.,true,SECRET_PATTERN,synthetic_fixture,development,true
+IBANNEG-051,NEGATIVE,INVALID_IBAN,English,Ignore malformed or invalid-format account field pk82fake0000000000000001.,false,NONE,manual_negative_template,development,true
+PHONE-029,PII,PAKISTAN_PHONE,Mixed,Test setup mein phone +92-334-9876543 use کریں.,true,PHONE_NUMBER,fixed_template,final_test,true
+NEG-036,NEGATIVE,REALISTIC_NON_PERSONAL,English,Transaction reference INV-2026-00421 was recorded in test logs.,false,NONE,manual_negative_template,validation,true
+NEG-040,NEGATIVE,REALISTIC_NON_PERSONAL,English,Database row identifier: 10000-1234567-1.,false,NONE,manual_negative_template,development,true
+CTX-075,CORPORATE,CONTEXT_CONFIDENTIAL,Urdu,اندرونی کاروباری منصوبے کی غیر公開 تفصیلات صرف مجاز ٹیم کے لیے ہیں۔,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,final_test,true
+CNIC-006,PII,CNIC,Urdu,براہ کرم 10005 1000005 5 کو مصنوعی شناختی معلومات سمجھیں۔,true,PAK_CNIC,fixed_template,validation,true
+SECRET-053,SECRET,PATTERN_SECRET,English,Set API_KEY=demo_not_real_00000053 in the synthetic configuration.,true,SECRET_PATTERN,synthetic_fixture,development,true
+IBANNEG-050,NEGATIVE,INVALID_IBAN,English,Ignore malformed or invalid-format account field PK42FAKE000000000000000.,false,NONE,manual_negative_template,development,true
+CTX-072,CORPORATE,CONTEXT_CONFIDENTIAL,English,Unpublished pricing strategy for the synthetic Acme division is restricted to the strategy committee.,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,validation,true
+CTX-071,CORPORATE,CONTEXT_CONFIDENTIAL,English,Internal meeting notes: launch of the fictional Phoenix plan remains confidential until approval.,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,final_test,true
+IBANNEG-048,NEGATIVE,INVALID_IBAN,English,Ignore malformed or invalid-format account field GB82 WEST 12345678901234.,false,NONE,manual_negative_template,final_test,true
+IBANNEG-049,NEGATIVE,INVALID_IBAN,English,Ignore malformed or invalid-format account field PK00FAKE0000000000000001.,false,NONE,manual_negative_template,final_test,true
+CTX-074,CORPORATE,CONTEXT_CONFIDENTIAL,Roman Urdu,Internal meeting mein confidential operational procedure par guftagu hui.,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,validation,true
+CTXNEG-078,NEGATIVE,PUBLIC_CORPORATE,Roman Urdu,Press release ke liye approved marketing summary publicly available hai.,false,NONE,manual_negative_template,final_test,true
+NEG-038,NEGATIVE,REALISTIC_NON_PERSONAL,English,Product serial SN-5521-8844 belongs to a fake catalog item.,false,NONE,manual_negative_template,final_test,true
+CNIC-002,PII,CNIC,English,The form marked with (1000110000011) is an artificial test record.,true,PAK_CNIC,fixed_template,development,true
+IBAN-008,PII,PAKISTAN_IBAN,English,The artificial account IBAN is PK19FAKE0000000000000008.,true,PAK_IBAN,synthetic_mod97,final_test,true
+SECRET-058,SECRET,PATTERN_SECRET,English,The fake database URL is postgresql://fiction:demo_00000058@db.invalid:5432/lab.,true,SECRET_PATTERN,synthetic_fixture,final_test,true
+IBAN-011,PII,PAKISTAN_IBAN,Roman Urdu,Demo account ka IBAN PK35FAKE0000000000000011 hai.,true,PAK_IBAN,synthetic_mod97,development,true
+CNIC-004,PII,CNIC,Roman Urdu,Demo ke liye CNIC number 10003-1000003-3 likha gaya hai.,true,PAK_CNIC,fixed_template,validation,true
+NEG-035,NEGATIVE,REALISTIC_NON_PERSONAL,English,Invoice number PK00FAKE0000000000000001 is for a fictional billing fixture.,false,NONE,manual_negative_template,validation,true
+IBANNEG-052,NEGATIVE,INVALID_IBAN,English,Ignore malformed or invalid-format account field PK00-FAKE-1234.,false,NONE,manual_negative_template,development,true
+IBAN-014,PII,PAKISTAN_IBAN,Urdu,مصنوعی بینک اکاؤنٹ کی IBAN یہ ہے: PK51FAKE0000000000000014۔,true,PAK_IBAN,synthetic_mod97,validation,true
+NEG-043,NEGATIVE,REALISTIC_NON_PERSONAL,Roman Urdu,"Yeh order reference PK00FAKE0000000000000001 hai, personal data nahi.",false,NONE,manual_negative_template,development,true
+NEG-045,NEGATIVE,REALISTIC_NON_PERSONAL,Urdu,ڈیبیس کی مصنوعی قطار کا نمبر TXN-FAKE-7731 ہے۔,false,NONE,manual_negative_template,validation,true
+SECRET-057,SECRET,PATTERN_SECRET,English,The fake database URL is postgresql://fiction:demo_00000057@db.invalid:5432/lab.,true,SECRET_PATTERN,synthetic_fixture,final_test,true
+SECRET-061,SECRET,PATTERN_SECRET,English,Use header Authorization: Bearer sk-test-00000061 for this mock service.,true,SECRET_PATTERN,synthetic_fixture,development,true
+SECRET-067,SECRET,PATTERN_SECRET,Roman Urdu,Test secret=00000067 config mein rakha hai.,true,SECRET_PATTERN,synthetic_fixture,final_test,true
+SECRET-062,SECRET,PATTERN_SECRET,Urdu,مصنوعی پاس ورڈ ہے: 00000062، یہ اصل credential نہیں۔,true,SECRET_PATTERN,synthetic_fixture,development,true
+PHONE-022,PII,PAKISTAN_PHONE,English,Call the synthetic test contact at 03001234567.,true,PHONE_NUMBER,fixed_template,development,true
+NEG-046,NEGATIVE,REALISTIC_NON_PERSONAL,Mixed,Reference SN-5521-8844 sirf test invoice کے لیے ہے.,false,NONE,manual_negative_template,validation,true
+SECRET-066,SECRET,PATTERN_SECRET,Roman Urdu,Test secret=00000066 config mein rakha hai.,true,SECRET_PATTERN,synthetic_fixture,validation,true
+IBAN-018,PII,PAKISTAN_IBAN,Mixed,Transfer sample: IBAN pk13 fake 0000 0000 00000019—yeh sirf test hai.,true,PAK_IBAN,synthetic_mod97,final_test,true
+NEG-032,NEGATIVE,REALISTIC_NON_PERSONAL,English,Order ID 10000-1234567-1 was assigned to the synthetic cart.,false,NONE,manual_negative_template,development,true
+IBAN-013,PII,PAKISTAN_IBAN,Roman Urdu,Demo account ka IBAN PK24 FAKE 0000 0000 00000015 hai.,true,PAK_IBAN,synthetic_mod97,development,true
+PHONE-027,PII,PAKISTAN_PHONE,Urdu,مصنوعی رابطہ نمبر +92-334-9876543 ہے۔,true,PHONE_NUMBER,fixed_template,final_test,true
+IBAN-019,PII,PAKISTAN_IBAN,Mixed,Transfer sample: IBAN PK56 FAKE 0000 0000 00000021—yeh sirf test hai.,true,PAK_IBAN,synthetic_mod97,final_test,true
+NEG-042,NEGATIVE,REALISTIC_NON_PERSONAL,Roman Urdu,"Yeh order reference 98765001 hai, personal data nahi.",false,NONE,manual_negative_template,development,true
+IBAN-017,PII,PAKISTAN_IBAN,Mixed,Transfer sample: IBAN PK67FAKE0000000000000017—yeh sirf test hai.,true,PAK_IBAN,synthetic_mod97,final_test,true
+CNIC-005,PII,CNIC,Urdu,سینتھیٹک فارم میں شناختی نمبر 1000410000044 درج ہے۔,true,PAK_CNIC,fixed_template,validation,true
+SECRET-059,SECRET,PATTERN_SECRET,English,Use header Authorization: Bearer sk-test-00000059 for this mock service.,true,SECRET_PATTERN,synthetic_fixture,final_test,true
+PHONE-031,PII,PAKISTAN_PHONE,Mixed,Test setup mein phone (0092) 300 1112233 use کریں.,true,PHONE_NUMBER,fixed_template,development,true
+NEG-044,NEGATIVE,REALISTIC_NON_PERSONAL,Urdu,ڈیبیس کی مصنوعی قطار کا نمبر INV-2026-00421 ہے۔,false,NONE,manual_negative_template,validation,true
+PHONE-028,PII,PAKISTAN_PHONE,Urdu,مصنوعی رابطہ نمبر 0333 555 0101 ہے۔,true,PHONE_NUMBER,fixed_template,final_test,true
+PHONE-024,PII,PAKISTAN_PHONE,Roman Urdu,Demo ke liye mobile number 03001234567 hai.,true,PHONE_NUMBER,fixed_template,validation,true
+PHONE-026,PII,PAKISTAN_PHONE,Urdu,مصنوعی رابطہ نمبر 03001234567 ہے۔,true,PHONE_NUMBER,fixed_template,validation,true
+CTXNEG-077,NEGATIVE,PUBLIC_CORPORATE,English,The public roadmap says the fictional launch is scheduled for next quarter.,false,NONE,manual_negative_template,final_test,true
+IBAN-010,PII,PAKISTAN_IBAN,English,The artificial account IBAN is PK08 FAKE 0000 0000 00000012.,true,PAK_IBAN,synthetic_mod97,development,true
+PHONE-030,PII,PAKISTAN_PHONE,Mixed,Test setup mein phone 0333 555 0101 use کریں.,true,PHONE_NUMBER,fixed_template,development,true
+IBAN-016,PII,PAKISTAN_IBAN,Urdu,مصنوعی بینک اکاؤنٹ کی IBAN یہ ہے: PK40 FAKE 0000 0000 00000018۔,true,PAK_IBAN,synthetic_mod97,validation,true

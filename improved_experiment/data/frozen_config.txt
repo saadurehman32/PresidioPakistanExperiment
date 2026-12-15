@@ -1,0 +1,8 @@
+RANDOM_SEED=20260715
+DETECTION_POLICY=binary
+CNIC=13-digit or dash/space format only
+IBAN=PK length 24, alphanumeric format, MOD-97 == 1
+PHONE=recognition-only +92/0092/03XX format
+SECRET=explicit synthetic pattern assignments
+CORPORATE_CONFIDENTIAL=keyword/context heuristic; no trained classifier
+FINAL_RULES_FROZEN_BEFORE_FINAL_TEST=true

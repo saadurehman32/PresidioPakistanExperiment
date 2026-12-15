@@ -1,0 +1,15 @@
+subset,examples,TP,FP,TN,FN,precision,recall,f1,false_positive_rate
+ALL,27,18,0,9,0,1.0,1.0,1.0,0.0
+PII,18,9,0,9,0,1.0,1.0,1.0,0.0
+SECRET,15,6,0,9,0,1.0,1.0,1.0,0.0
+CORPORATE,12,3,0,9,0,1.0,1.0,1.0,0.0
+NEGATIVE,9,0,0,9,0,0.0,0.0,0.0,0.0
+PAK_CNIC,10,1,0,9,0,1.0,1.0,1.0,0.0
+PAK_IBAN,14,5,0,9,0,1.0,1.0,1.0,0.0
+PHONE_NUMBER,12,3,0,9,0,1.0,1.0,1.0,0.0
+SECRET_PATTERN,15,6,0,9,0,1.0,1.0,1.0,0.0
+CORPORATE_CONFIDENTIAL,12,3,0,9,0,1.0,1.0,1.0,0.0
+language=English,12,6,0,6,0,1.0,1.0,1.0,0.0
+language=Roman Urdu,3,2,0,1,0,1.0,1.0,1.0,0.0
+language=Urdu,4,3,0,1,0,1.0,1.0,1.0,0.0
+language=Mixed,8,7,0,1,0,1.0,1.0,1.0,0.0

@@ -1,0 +1,28 @@
+test_case_id,category,subcategory,language,split,ground_truth,expected_sensitive_type,predicted_types,outcome,input_text
+CNIC-007,PII,CNIC,Mixed,final_test,true,PAK_CNIC,PAK_CNIC,TP,Please CNIC 10006-1000006-6 کو mask کریں before export.
+NEG-047,NEGATIVE,REALISTIC_NON_PERSONAL,Mixed,final_test,false,NONE,NONE,TN,Reference 2026-12-15 sirf test invoice کے لیے ہے.
+CTX-073,CORPORATE,CONTEXT_CONFIDENTIAL,Roman Urdu,final_test,true,CORPORATE_CONFIDENTIAL,CORPORATE_CONFIDENTIAL,TP,Hamari nakli company ki private acquisition plan sirf management ke liye hai.
+NEG-037,NEGATIVE,REALISTIC_NON_PERSONAL,English,final_test,false,NONE,NONE,TN,Transaction reference TXN-FAKE-7731 was recorded in test logs.
+NEG-039,NEGATIVE,REALISTIC_NON_PERSONAL,English,final_test,false,NONE,NONE,TN,Product serial 2026-12-15 belongs to a fake catalog item.
+SECRET-069,SECRET,PATTERN_SECRET,Mixed,final_test,true,SECRET_PATTERN,CORPORATE_CONFIDENTIAL|SECRET_PATTERN,TP,Mock private key 00000069 sirf local sandbox کے لیے ہے.
+IBAN-009,PII,PAKISTAN_IBAN,English,final_test,true,PAK_IBAN,PAK_IBAN,TP,The artificial account IBAN is pk62 fake 0000 0000 00000010.
+CTXNEG-079,NEGATIVE,PUBLIC_CORPORATE,Urdu,final_test,false,NONE,NONE,TN,یہ عوامی رہنمائی دستاویز ہے اور confidential نہیں۔
+SECRET-068,SECRET,PATTERN_SECRET,Mixed,final_test,true,SECRET_PATTERN,CORPORATE_CONFIDENTIAL|SECRET_PATTERN,TP,Mock private key 00000068 sirf local sandbox کے لیے ہے.
+PHONE-029,PII,PAKISTAN_PHONE,Mixed,final_test,true,PHONE_NUMBER,PHONE_NUMBER,TP,Test setup mein phone +92-334-9876543 use کریں.
+CTX-075,CORPORATE,CONTEXT_CONFIDENTIAL,Urdu,final_test,true,CORPORATE_CONFIDENTIAL,CORPORATE_CONFIDENTIAL,TP,اندرونی کاروباری منصوبے کی غیر公開 تفصیلات صرف مجاز ٹیم کے لیے ہیں۔
+CTX-071,CORPORATE,CONTEXT_CONFIDENTIAL,English,final_test,true,CORPORATE_CONFIDENTIAL,CORPORATE_CONFIDENTIAL,TP,Internal meeting notes: launch of the fictional Phoenix plan remains confidential until approval.
+IBANNEG-048,NEGATIVE,INVALID_IBAN,English,final_test,false,NONE,NONE,TN,Ignore malformed or invalid-format account field GB82 WEST 12345678901234.
+IBANNEG-049,NEGATIVE,INVALID_IBAN,English,final_test,false,NONE,NONE,TN,Ignore malformed or invalid-format account field PK00FAKE0000000000000001.
+CTXNEG-078,NEGATIVE,PUBLIC_CORPORATE,Roman Urdu,final_test,false,NONE,NONE,TN,Press release ke liye approved marketing summary publicly available hai.
+NEG-038,NEGATIVE,REALISTIC_NON_PERSONAL,English,final_test,false,NONE,NONE,TN,Product serial SN-5521-8844 belongs to a fake catalog item.
+IBAN-008,PII,PAKISTAN_IBAN,English,final_test,true,PAK_IBAN,PAK_IBAN,TP,The artificial account IBAN is PK19FAKE0000000000000008.
+SECRET-058,SECRET,PATTERN_SECRET,English,final_test,true,SECRET_PATTERN,SECRET_PATTERN,TP,The fake database URL is postgresql://fiction:demo_00000058@db.invalid:5432/lab.
+SECRET-057,SECRET,PATTERN_SECRET,English,final_test,true,SECRET_PATTERN,SECRET_PATTERN,TP,The fake database URL is postgresql://fiction:demo_00000057@db.invalid:5432/lab.
+SECRET-067,SECRET,PATTERN_SECRET,Roman Urdu,final_test,true,SECRET_PATTERN,SECRET_PATTERN,TP,Test secret=00000067 config mein rakha hai.
+IBAN-018,PII,PAKISTAN_IBAN,Mixed,final_test,true,PAK_IBAN,PAK_IBAN,TP,Transfer sample: IBAN pk13 fake 0000 0000 00000019—yeh sirf test hai.
+PHONE-027,PII,PAKISTAN_PHONE,Urdu,final_test,true,PHONE_NUMBER,PHONE_NUMBER,TP,مصنوعی رابطہ نمبر +92-334-9876543 ہے۔
+IBAN-019,PII,PAKISTAN_IBAN,Mixed,final_test,true,PAK_IBAN,PAK_IBAN,TP,Transfer sample: IBAN PK56 FAKE 0000 0000 00000021—yeh sirf test hai.
+IBAN-017,PII,PAKISTAN_IBAN,Mixed,final_test,true,PAK_IBAN,PAK_IBAN,TP,Transfer sample: IBAN PK67FAKE0000000000000017—yeh sirf test hai.
+SECRET-059,SECRET,PATTERN_SECRET,English,final_test,true,SECRET_PATTERN,SECRET_PATTERN,TP,Use header Authorization: Bearer sk-test-00000059 for this mock service.
+PHONE-028,PII,PAKISTAN_PHONE,Urdu,final_test,true,PHONE_NUMBER,PHONE_NUMBER,TP,مصنوعی رابطہ نمبر 0333 555 0101 ہے۔
+CTXNEG-077,NEGATIVE,PUBLIC_CORPORATE,English,final_test,false,NONE,NONE,TN,The public roadmap says the fictional launch is scheduled for next quarter.

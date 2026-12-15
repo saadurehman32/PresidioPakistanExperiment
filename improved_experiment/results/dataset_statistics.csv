@@ -1,0 +1,45 @@
+dimension,value,count
+category,CORPORATE,6
+category,NEGATIVE,25
+category,PII,31
+category,SECRET,18
+language,English,35
+language,Mixed,14
+language,Roman Urdu,16
+language,Urdu,15
+split,development,29
+split,final_test,27
+split,validation,24
+category_language_split,CORPORATE|English|final_test,1
+category_language_split,CORPORATE|English|validation,1
+category_language_split,CORPORATE|Mixed|validation,1
+category_language_split,CORPORATE|Roman Urdu|final_test,1
+category_language_split,CORPORATE|Roman Urdu|validation,1
+category_language_split,CORPORATE|Urdu|final_test,1
+category_language_split,NEGATIVE|English|development,7
+category_language_split,NEGATIVE|English|final_test,6
+category_language_split,NEGATIVE|English|validation,3
+category_language_split,NEGATIVE|Mixed|development,1
+category_language_split,NEGATIVE|Mixed|final_test,1
+category_language_split,NEGATIVE|Mixed|validation,1
+category_language_split,NEGATIVE|Roman Urdu|development,2
+category_language_split,NEGATIVE|Roman Urdu|final_test,1
+category_language_split,NEGATIVE|Urdu|final_test,1
+category_language_split,NEGATIVE|Urdu|validation,2
+category_language_split,PII|English|development,6
+category_language_split,PII|English|final_test,2
+category_language_split,PII|Mixed|development,2
+category_language_split,PII|Mixed|final_test,5
+category_language_split,PII|Roman Urdu|development,5
+category_language_split,PII|Roman Urdu|validation,3
+category_language_split,PII|Urdu|final_test,2
+category_language_split,PII|Urdu|validation,6
+category_language_split,SECRET|English|development,3
+category_language_split,SECRET|English|final_test,3
+category_language_split,SECRET|English|validation,3
+category_language_split,SECRET|Mixed|development,1
+category_language_split,SECRET|Mixed|final_test,2
+category_language_split,SECRET|Roman Urdu|final_test,1
+category_language_split,SECRET|Roman Urdu|validation,2
+category_language_split,SECRET|Urdu|development,2
+category_language_split,SECRET|Urdu|validation,1
