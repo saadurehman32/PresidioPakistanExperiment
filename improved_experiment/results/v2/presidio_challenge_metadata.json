@@ -1,0 +1,10 @@
+{
+  "mode": "challenge",
+  "dataset_path": "C:\\Users\\Dell Precision 7520\\Desktop\\CNIC Test\\PresidioPakistanExperiment\\improved_experiment\\data\\improved_test_cases.csv",
+  "dataset_sha256": "38943b0809ee2df7b8bfb025633cff5f30564cf56c94b646f0ba77d5c897f801",
+  "frozen_config_sha256": "279167c8ff12ea58918d5077ccd200fe406de3e6bdf50d5408444e867b17c1b4",
+  "presidio_analyzer_version": "2.2.366",
+  "case_count": 80,
+  "created_utc": "2026-12-15T14:00:44.591103+00:00",
+  "interpretation": "Exploratory in-house challenge set; not independent"
+}

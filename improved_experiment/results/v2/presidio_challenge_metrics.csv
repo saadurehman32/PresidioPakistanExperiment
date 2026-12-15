@@ -1,0 +1,33 @@
+model,subset,n_cases,TP,FP,TN,FN,precision,precision_wilson_95_low,precision_wilson_95_high,recall,recall_wilson_95_low,recall_wilson_95_high,f1,false_positive_rate,fpr_wilson_95_low,fpr_wilson_95_high
+Presidio default,PAK_CNIC,80,0,0,73,7,0.0,0.0,0.0,0.0,0.0,0.35433,0.0,0.0,0.0,0.049992
+Presidio default,PAK_IBAN,80,0,0,68,12,0.0,0.0,0.0,0.0,0.0,0.242494,0.0,0.0,0.0,0.053471
+Presidio default,PHONE_NUMBER,80,12,0,68,0,1.0,0.757506,1.0,1.0,0.757506,1.0,1.0,0.0,0.0,0.053471
+Presidio default,OVERALL_MICRO,80,12,0,209,19,1.0,0.757506,1.0,0.387097,0.237331,0.561759,0.55814,0.0,0.0,0.018048
+Presidio default,language=English|PAK_CNIC,35,0,0,33,2,0.0,0.0,0.0,0.0,0.0,0.65762,0.0,0.0,0.0,0.10427
+Presidio default,language=English|PAK_IBAN,35,0,0,32,3,0.0,0.0,0.0,0.0,0.0,0.561497,0.0,0.0,0.0,0.107179
+Presidio default,language=English|PHONE_NUMBER,35,3,0,32,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.107179
+Presidio default,language=Mixed|PAK_CNIC,14,0,0,13,1,0.0,0.0,0.0,0.0,0.0,0.793451,0.0,0.0,0.0,0.228095
+Presidio default,language=Mixed|PAK_IBAN,14,0,0,11,3,0.0,0.0,0.0,0.0,0.0,0.561497,0.0,0.0,0.0,0.258833
+Presidio default,language=Mixed|PHONE_NUMBER,14,3,0,11,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.258833
+Presidio default,language=Roman Urdu|PAK_CNIC,16,0,0,14,2,0.0,0.0,0.0,0.0,0.0,0.65762,0.0,0.0,0.0,0.215311
+Presidio default,language=Roman Urdu|PAK_IBAN,16,0,0,13,3,0.0,0.0,0.0,0.0,0.0,0.561497,0.0,0.0,0.0,0.228095
+Presidio default,language=Roman Urdu|PHONE_NUMBER,16,3,0,13,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.228095
+Presidio default,language=Urdu|PAK_CNIC,15,0,0,13,2,0.0,0.0,0.0,0.0,0.0,0.65762,0.0,0.0,0.0,0.228095
+Presidio default,language=Urdu|PAK_IBAN,15,0,0,12,3,0.0,0.0,0.0,0.0,0.0,0.561497,0.0,0.0,0.0,0.242494
+Presidio default,language=Urdu|PHONE_NUMBER,15,3,0,12,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.242494
+Presidio + Pakistan recognizers,PAK_CNIC,80,6,0,73,1,1.0,0.609666,1.0,0.857143,0.486872,0.97432,0.923077,0.0,0.0,0.049992
+Presidio + Pakistan recognizers,PAK_IBAN,80,12,0,68,0,1.0,0.757506,1.0,1.0,0.757506,1.0,1.0,0.0,0.0,0.053471
+Presidio + Pakistan recognizers,PHONE_NUMBER,80,12,0,68,0,1.0,0.757506,1.0,1.0,0.757506,1.0,1.0,0.0,0.0,0.053471
+Presidio + Pakistan recognizers,OVERALL_MICRO,80,30,0,209,1,1.0,0.886487,1.0,0.967742,0.838059,0.994283,0.983607,0.0,0.0,0.018048
+Presidio + Pakistan recognizers,language=English|PAK_CNIC,35,1,0,33,1,1.0,0.206549,1.0,0.5,0.094531,0.905469,0.666667,0.0,0.0,0.10427
+Presidio + Pakistan recognizers,language=English|PAK_IBAN,35,3,0,32,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.107179
+Presidio + Pakistan recognizers,language=English|PHONE_NUMBER,35,3,0,32,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.107179
+Presidio + Pakistan recognizers,language=Mixed|PAK_CNIC,14,1,0,13,0,1.0,0.206549,1.0,1.0,0.206549,1.0,1.0,0.0,0.0,0.228095
+Presidio + Pakistan recognizers,language=Mixed|PAK_IBAN,14,3,0,11,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.258833
+Presidio + Pakistan recognizers,language=Mixed|PHONE_NUMBER,14,3,0,11,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.258833
+Presidio + Pakistan recognizers,language=Roman Urdu|PAK_CNIC,16,2,0,14,0,1.0,0.34238,1.0,1.0,0.34238,1.0,1.0,0.0,0.0,0.215311
+Presidio + Pakistan recognizers,language=Roman Urdu|PAK_IBAN,16,3,0,13,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.228095
+Presidio + Pakistan recognizers,language=Roman Urdu|PHONE_NUMBER,16,3,0,13,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.228095
+Presidio + Pakistan recognizers,language=Urdu|PAK_CNIC,15,2,0,13,0,1.0,0.34238,1.0,1.0,0.34238,1.0,1.0,0.0,0.0,0.228095
+Presidio + Pakistan recognizers,language=Urdu|PAK_IBAN,15,3,0,12,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.242494
+Presidio + Pakistan recognizers,language=Urdu|PHONE_NUMBER,15,3,0,12,0,1.0,0.438503,1.0,1.0,0.438503,1.0,1.0,0.0,0.0,0.242494

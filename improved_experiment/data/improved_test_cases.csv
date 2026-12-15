@@ -33,7 +33,7 @@ IBANNEG-051,NEGATIVE,INVALID_IBAN,English,Ignore malformed or invalid-format acc
 PHONE-029,PII,PAKISTAN_PHONE,Mixed,Test setup mein phone +92-334-9876543 use کریں.,true,PHONE_NUMBER,fixed_template,final_test,true
 NEG-036,NEGATIVE,REALISTIC_NON_PERSONAL,English,Transaction reference INV-2026-00421 was recorded in test logs.,false,NONE,manual_negative_template,validation,true
 NEG-040,NEGATIVE,REALISTIC_NON_PERSONAL,English,Database row identifier: 10000-1234567-1.,false,NONE,manual_negative_template,development,true
-CTX-075,CORPORATE,CONTEXT_CONFIDENTIAL,Urdu,اندرونی کاروباری منصوبے کی غیر公開 تفصیلات صرف مجاز ٹیم کے لیے ہیں۔,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,final_test,true
+CTX-075,CORPORATE,CONTEXT_CONFIDENTIAL,Urdu,اندرونی کاروباری منصوبے کی غیر عوامی تفصیلات صرف مجاز ٹیم کے لیے ہیں۔,true,CORPORATE_CONFIDENTIAL,manual_synthetic_template,final_test,true
 CNIC-006,PII,CNIC,Urdu,براہ کرم 10005 1000005 5 کو مصنوعی شناختی معلومات سمجھیں۔,true,PAK_CNIC,fixed_template,validation,true
 SECRET-053,SECRET,PATTERN_SECRET,English,Set API_KEY=demo_not_real_00000053 in the synthetic configuration.,true,SECRET_PATTERN,synthetic_fixture,development,true
 IBANNEG-050,NEGATIVE,INVALID_IBAN,English,Ignore malformed or invalid-format account field PK42FAKE000000000000000.,false,NONE,manual_negative_template,development,true

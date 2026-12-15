@@ -1,0 +1,161 @@
+model,test_case_id,category,language,expected_sensitive_type,predicted_types,extra_wrong_labels,outcome,predicted_spans
+Presidio default,PHONE-023,PII,Roman Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 27, ""end"": 43}]"
+Presidio + Pakistan recognizers,PHONE-023,PII,Roman Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 27, ""end"": 43}]"
+Presidio default,CTX-076,CORPORATE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTX-076,CORPORATE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-015,PII,Urdu,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-015,PII,Urdu,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 34, ""end"": 62}]"
+Presidio default,SECRET-064,SECRET,Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-064,SECRET,Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,CNIC-001,PII,English,PAK_CNIC,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,CNIC-001,PII,English,PAK_CNIC,PAK_CNIC,NONE,TP,"[{""entity_type"": ""PAK_CNIC"", ""start"": 19, ""end"": 34}]"
+Presidio default,CNIC-007,PII,Mixed,PAK_CNIC,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,CNIC-007,PII,Mixed,PAK_CNIC,PAK_CNIC,NONE,TP,"[{""entity_type"": ""PAK_CNIC"", ""start"": 12, ""end"": 27}]"
+Presidio default,PHONE-021,PII,English,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 35, ""end"": 51}]"
+Presidio + Pakistan recognizers,PHONE-021,PII,English,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 35, ""end"": 51}]"
+Presidio default,CTXNEG-080,NEGATIVE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTXNEG-080,NEGATIVE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-047,NEGATIVE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-047,NEGATIVE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio default,CTX-073,CORPORATE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTX-073,CORPORATE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-065,SECRET,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-065,SECRET,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-037,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-037,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-033,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-033,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,PHONE-020,PII,English,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 35, ""end"": 50}]"
+Presidio + Pakistan recognizers,PHONE-020,PII,English,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 34, ""end"": 50}]"
+Presidio default,CNIC-003,PII,Roman Urdu,PAK_CNIC,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,CNIC-003,PII,Roman Urdu,PAK_CNIC,PAK_CNIC,NONE,TP,"[{""entity_type"": ""PAK_CNIC"", ""start"": 15, ""end"": 30}]"
+Presidio default,SECRET-060,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-060,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-054,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-054,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-055,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-055,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-039,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-039,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,PHONE-025,PII,Roman Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 27, ""end"": 42}]"
+Presidio + Pakistan recognizers,PHONE-025,PII,Roman Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 27, ""end"": 42}]"
+Presidio default,SECRET-063,SECRET,Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-063,SECRET,Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-034,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-034,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-056,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-056,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-069,SECRET,Mixed,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-069,SECRET,Mixed,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-009,PII,English,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-009,PII,English,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 31, ""end"": 59}]"
+Presidio default,CTXNEG-079,NEGATIVE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTXNEG-079,NEGATIVE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-041,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-041,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-012,PII,Roman Urdu,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-012,PII,Roman Urdu,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 21, ""end"": 49}]"
+Presidio default,SECRET-068,SECRET,Mixed,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-068,SECRET,Mixed,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-070,SECRET,Mixed,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-070,SECRET,Mixed,NONE,NONE,NONE,TN,[]
+Presidio default,IBANNEG-051,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,IBANNEG-051,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,PHONE-029,PII,Mixed,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 22, ""end"": 37}]"
+Presidio + Pakistan recognizers,PHONE-029,PII,Mixed,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 22, ""end"": 37}]"
+Presidio default,NEG-036,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-036,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-040,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-040,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,CTX-075,CORPORATE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTX-075,CORPORATE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,CNIC-006,PII,Urdu,PAK_CNIC,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,CNIC-006,PII,Urdu,PAK_CNIC,PAK_CNIC,NONE,TP,"[{""entity_type"": ""PAK_CNIC"", ""start"": 9, ""end"": 24}]"
+Presidio default,SECRET-053,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-053,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBANNEG-050,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,IBANNEG-050,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,CTX-072,CORPORATE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTX-072,CORPORATE,English,NONE,NONE,NONE,TN,[]
+Presidio default,CTX-071,CORPORATE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTX-071,CORPORATE,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBANNEG-048,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,IBANNEG-048,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBANNEG-049,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,IBANNEG-049,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,CTX-074,CORPORATE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTX-074,CORPORATE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,CTXNEG-078,NEGATIVE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTXNEG-078,NEGATIVE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-038,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-038,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,CNIC-002,PII,English,PAK_CNIC,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,CNIC-002,PII,English,PAK_CNIC,NONE,NONE,FN,[]
+Presidio default,IBAN-008,PII,English,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-008,PII,English,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 31, ""end"": 55}]"
+Presidio default,SECRET-058,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-058,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-011,PII,Roman Urdu,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-011,PII,Roman Urdu,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 21, ""end"": 45}]"
+Presidio default,CNIC-004,PII,Roman Urdu,PAK_CNIC,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,CNIC-004,PII,Roman Urdu,PAK_CNIC,PAK_CNIC,NONE,TP,"[{""entity_type"": ""PAK_CNIC"", ""start"": 25, ""end"": 40}]"
+Presidio default,NEG-035,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-035,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBANNEG-052,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,IBANNEG-052,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-014,PII,Urdu,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-014,PII,Urdu,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 34, ""end"": 58}]"
+Presidio default,NEG-043,NEGATIVE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-043,NEGATIVE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,NEG-045,NEGATIVE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-045,NEGATIVE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-057,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-057,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-061,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-061,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-067,SECRET,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-067,SECRET,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-062,SECRET,Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-062,SECRET,Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,PHONE-022,PII,English,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 35, ""end"": 46}]"
+Presidio + Pakistan recognizers,PHONE-022,PII,English,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 35, ""end"": 46}]"
+Presidio default,NEG-046,NEGATIVE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-046,NEGATIVE,Mixed,NONE,NONE,NONE,TN,[]
+Presidio default,SECRET-066,SECRET,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-066,SECRET,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-018,PII,Mixed,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-018,PII,Mixed,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 22, ""end"": 50}]"
+Presidio default,NEG-032,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-032,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-013,PII,Roman Urdu,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-013,PII,Roman Urdu,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 21, ""end"": 49}]"
+Presidio default,PHONE-027,PII,Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 18, ""end"": 33}]"
+Presidio + Pakistan recognizers,PHONE-027,PII,Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 18, ""end"": 33}]"
+Presidio default,IBAN-019,PII,Mixed,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-019,PII,Mixed,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 22, ""end"": 50}]"
+Presidio default,NEG-042,NEGATIVE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-042,NEGATIVE,Roman Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-017,PII,Mixed,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-017,PII,Mixed,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 22, ""end"": 46}]"
+Presidio default,CNIC-005,PII,Urdu,PAK_CNIC,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,CNIC-005,PII,Urdu,PAK_CNIC,PAK_CNIC,NONE,TP,"[{""entity_type"": ""PAK_CNIC"", ""start"": 30, ""end"": 43}]"
+Presidio default,SECRET-059,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,SECRET-059,SECRET,English,NONE,NONE,NONE,TN,[]
+Presidio default,PHONE-031,PII,Mixed,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 22, ""end"": 40}]"
+Presidio + Pakistan recognizers,PHONE-031,PII,Mixed,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 22, ""end"": 40}]"
+Presidio default,NEG-044,NEGATIVE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,NEG-044,NEGATIVE,Urdu,NONE,NONE,NONE,TN,[]
+Presidio default,PHONE-028,PII,Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 18, ""end"": 31}]"
+Presidio + Pakistan recognizers,PHONE-028,PII,Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 18, ""end"": 31}]"
+Presidio default,PHONE-024,PII,Roman Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 27, ""end"": 38}]"
+Presidio + Pakistan recognizers,PHONE-024,PII,Roman Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 27, ""end"": 38}]"
+Presidio default,PHONE-026,PII,Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 18, ""end"": 29}]"
+Presidio + Pakistan recognizers,PHONE-026,PII,Urdu,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 18, ""end"": 29}]"
+Presidio default,CTXNEG-077,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio + Pakistan recognizers,CTXNEG-077,NEGATIVE,English,NONE,NONE,NONE,TN,[]
+Presidio default,IBAN-010,PII,English,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-010,PII,English,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 31, ""end"": 59}]"
+Presidio default,PHONE-030,PII,Mixed,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 22, ""end"": 35}]"
+Presidio + Pakistan recognizers,PHONE-030,PII,Mixed,PHONE_NUMBER,PHONE_NUMBER,NONE,TP,"[{""entity_type"": ""PHONE_NUMBER"", ""start"": 22, ""end"": 35}]"
+Presidio default,IBAN-016,PII,Urdu,PAK_IBAN,NONE,NONE,FN,[]
+Presidio + Pakistan recognizers,IBAN-016,PII,Urdu,PAK_IBAN,PAK_IBAN,NONE,TP,"[{""entity_type"": ""PAK_IBAN"", ""start"": 34, ""end"": 62}]"

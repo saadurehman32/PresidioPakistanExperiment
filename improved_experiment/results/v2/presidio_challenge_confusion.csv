@@ -1,0 +1,9 @@
+model,subset,TP,FP,TN,FN
+Presidio default,PAK_CNIC,0,0,73,7
+Presidio default,PAK_IBAN,0,0,68,12
+Presidio default,PHONE_NUMBER,12,0,68,0
+Presidio default,OVERALL_MICRO,12,0,209,19
+Presidio + Pakistan recognizers,PAK_CNIC,6,0,73,1
+Presidio + Pakistan recognizers,PAK_IBAN,12,0,68,0
+Presidio + Pakistan recognizers,PHONE_NUMBER,12,0,68,0
+Presidio + Pakistan recognizers,OVERALL_MICRO,30,0,209,1

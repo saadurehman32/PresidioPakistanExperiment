@@ -158,7 +158,7 @@ def main() -> None:
         ("English", "Unpublished pricing strategy for the synthetic Acme division is restricted to the strategy committee."),
         ("Roman Urdu", "Hamari nakli company ki private acquisition plan sirf management ke liye hai."),
         ("Roman Urdu", "Internal meeting mein confidential operational procedure par guftagu hui."),
-        ("Urdu", "اندرونی کاروباری منصوبے کی غیر公開 تفصیلات صرف مجاز ٹیم کے لیے ہیں۔"),
+        ("Urdu", "اندرونی کاروباری منصوبے کی غیر عوامی تفصیلات صرف مجاز ٹیم کے لیے ہیں۔"),
         ("Mixed", "Customer acquisition plan private ہے; isay external team کے ساتھ share na karein."),
     ]
     for i, (lang, text) in enumerate(context_templates):
